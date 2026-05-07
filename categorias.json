@@ -1,0 +1,32 @@
+{
+    "electronica": {
+      "nombre": "Electrónica, Audio y Video",
+      "comision_clasica": 0.10,
+      "comision_premium": 0.15,
+      "costo_fijo": 30
+    },
+    "hogar": {
+      "nombre": "Hogar, Muebles y Jardín",
+      "comision_clasica": 0.12,
+      "comision_premium": 0.175,
+      "costo_fijo": 30
+    },
+    "ropa": {
+      "nombre": "Ropa, Bolsas y Calzado",
+      "comision_clasica": 0.15,
+      "comision_premium": 0.20,
+      "costo_fijo": 30
+    },
+    "belleza": {
+      "nombre": "Belleza y Cuidado Personal",
+      "comision_clasica": 0.11,
+      "comision_premium": 0.16,
+      "costo_fijo": 30
+    },
+    "juguetes": {
+      "nombre": "Juegos y Juguetes",
+      "comision_clasica": 0.13,
+      "comision_premium": 0.185,
+      "costo_fijo": 30
+    }
+  }
